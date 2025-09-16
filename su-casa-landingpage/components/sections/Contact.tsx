@@ -110,14 +110,14 @@ const Contact = () => {
       // Reset form after success
       setTimeout(() => {
         setFormData({
-          parentName: '',
+          childFirstName: '',
+          childLastName: '',
+          childDateOfBirth: '',
+          parentFullName: '',
           email: '',
           phone: '',
-          childName: '',
-          childAge: '',
-          serviceType: '',
-          urgency: '',
-          concerns: '',
+          address: '',
+          primaryConcerns: '',
           consent: false
         })
         setFormState('idle')
