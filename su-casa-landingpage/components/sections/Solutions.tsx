@@ -199,11 +199,11 @@ const Solutions = () => {
               <Button
                 size="lg"
                 variant="outline"
-                onClick={() => window.open('tel:+1234567890', '_self')}
+                onClick={() => window.open('tel:7073597385', '_self')}
                 className="px-8 border-amber-300 text-amber-700 hover:bg-amber-50"
               >
                 <Phone className="w-5 h-5 mr-2" />
-                Call (123) 456-7890
+                Call 707-359-7385
               </Button>
             </div>
             <p className="text-amber-600 text-sm mt-4">

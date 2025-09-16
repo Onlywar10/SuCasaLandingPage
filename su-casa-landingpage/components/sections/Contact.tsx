@@ -150,10 +150,10 @@ const Contact = () => {
           {/* Contact Form */}
           <Card className="therapy-card hover:shadow-lg transition-all duration-300">
             <CardHeader>
-              <CardTitle className="text-2xl text-blue-900">
+              <CardTitle className="text-2xl text-amber-900">
                 Schedule Your Free Consultation
               </CardTitle>
-              <CardDescription className="text-blue-700">
+              <CardDescription className="text-amber-700">
                 Tell us about your child and we'll reach out within 24 hours to schedule
                 a complimentary consultation.
               </CardDescription>
@@ -161,7 +161,7 @@ const Contact = () => {
             <CardContent>
               <form
                 onSubmit={handleSubmit}
-                className="space-y-6 hover:bg-blue-50/30 transition-all duration-300 rounded-lg p-4 -m-4"
+                className="space-y-6 hover:bg-amber-50/30 transition-all duration-300 rounded-lg p-4 -m-4"
                 onMouseEnter={(e) => {
                   e.currentTarget.style.transform = 'scale(1.01)';
                   e.currentTarget.style.transition = 'all 0.3s ease';
@@ -174,14 +174,14 @@ const Contact = () => {
                 {/* Child Information */}
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-sm font-medium text-blue-800 mb-2">
+                    <label className="block text-sm font-medium text-amber-800 mb-2">
                       Child's First Name *
                     </label>
                     <Input
                       value={formData.childFirstName}
                       onChange={(e) => handleInputChange('childFirstName', e.target.value)}
                       placeholder="First Name"
-                      className={`transition-all duration-200 hover:border-blue-400 focus:border-blue-600 ${errors.childFirstName ? 'border-red-500' : ''}`}
+                      className={`transition-all duration-200 hover:border-amber-400 focus:border-amber-600 ${errors.childFirstName ? 'border-red-500' : ''}`}
                       disabled={formState === 'submitting'}
                     />
                     {errors.childFirstName && (
@@ -192,7 +192,7 @@ const Contact = () => {
                     )}
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-blue-800 mb-2">
+                    <label className="block text-sm font-medium text-amber-800 mb-2">
                       Child's Last Name *
                     </label>
                     <Input
@@ -212,7 +212,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-blue-800 mb-2">
+                  <label className="block text-sm font-medium text-amber-800 mb-2">
                     Child's Date of Birth *
                   </label>
                   <Input
@@ -232,7 +232,7 @@ const Contact = () => {
 
                 {/* Parent Information */}
                 <div>
-                  <label className="block text-sm font-medium text-blue-800 mb-2">
+                  <label className="block text-sm font-medium text-amber-800 mb-2">
                     Parent/Guardian Full Name *
                   </label>
                   <Input
@@ -252,7 +252,7 @@ const Contact = () => {
 
                 <div className="grid md:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-sm font-medium text-blue-800 mb-2">
+                    <label className="block text-sm font-medium text-amber-800 mb-2">
                       Email *
                     </label>
                     <Input
@@ -271,7 +271,7 @@ const Contact = () => {
                     )}
                   </div>
                   <div>
-                    <label className="block text-sm font-medium text-blue-800 mb-2">
+                    <label className="block text-sm font-medium text-amber-800 mb-2">
                       Phone *
                     </label>
                     <Input
@@ -292,7 +292,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-blue-800 mb-2">
+                  <label className="block text-sm font-medium text-amber-800 mb-2">
                     Address *
                   </label>
                   <Input
@@ -311,7 +311,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-blue-800 mb-2">
+                  <label className="block text-sm font-medium text-amber-800 mb-2">
                     Primary Concerns *
                   </label>
                   <Textarea
@@ -417,70 +417,70 @@ const Contact = () => {
               </CardHeader>
               <CardContent className="space-y-6">
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Phone className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Phone className="w-6 h-6 text-amber-600" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-900 mb-1">Phone</h4>
-                    <p className="text-blue-800 font-medium text-lg">707-359-7385</p>
-                    <p className="text-blue-600 text-sm">
+                    <h4 className="font-semibold text-amber-900 mb-1">Phone</h4>
+                    <p className="text-amber-800 font-medium text-lg">707-359-7385</p>
+                    <p className="text-amber-600 text-sm">
                       Call or text for fastest response
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Mail className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-6 h-6 text-amber-600" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-900 mb-1">Email</h4>
-                    <p className="text-blue-800 font-medium">admin@sucasatherapy.com</p>
-                    <p className="text-blue-600 text-sm">
+                    <h4 className="font-semibold text-amber-900 mb-1">Email</h4>
+                    <p className="text-amber-800 font-medium">admin@sucasatherapy.com</p>
+                    <p className="text-amber-600 text-sm">
                       We respond within 24 hours
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <MapPin className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <MapPin className="w-6 h-6 text-amber-600" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-900 mb-1">Service Area</h4>
-                    <p className="text-blue-800 font-medium">
+                    <h4 className="font-semibold text-amber-900 mb-1">Service Area</h4>
+                    <p className="text-amber-800 font-medium">
                       Roseville and surrounding areas
                     </p>
-                    <p className="text-blue-600 text-sm">
+                    <p className="text-amber-600 text-sm">
                       In-home services available
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <Clock className="w-6 h-6 text-blue-600" />
+                  <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Clock className="w-6 h-6 text-amber-600" />
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-900 mb-1">Assistance Hours</h4>
-                    <div className="text-blue-800 font-medium space-y-1">
+                    <h4 className="font-semibold text-amber-900 mb-1">Assistance Hours</h4>
+                    <div className="text-amber-800 font-medium space-y-1">
                       <p>Mon – Fri: 9:00am – 5:00pm</p>
                       <p>Saturday and Sunday: CLOSED</p>
                     </div>
-                    <p className="text-blue-600 text-sm mt-2">
+                    <p className="text-amber-600 text-sm mt-2">
                       Evening appointments may be available
                     </p>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <span className="text-blue-600 font-bold text-lg">@</span>
+                  <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <span className="text-amber-600 font-bold text-lg">@</span>
                   </div>
                   <div>
-                    <h4 className="font-semibold text-blue-900 mb-1">Instagram</h4>
-                    <p className="text-blue-800 font-medium">@sucasatherapy</p>
-                    <p className="text-blue-600 text-sm">
+                    <h4 className="font-semibold text-amber-900 mb-1">Instagram</h4>
+                    <p className="text-amber-800 font-medium">@sucasatherapy</p>
+                    <p className="text-amber-600 text-sm">
                       Follow us for tips and updates
                     </p>
                   </div>

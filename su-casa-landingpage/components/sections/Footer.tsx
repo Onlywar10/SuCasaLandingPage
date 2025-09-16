@@ -50,14 +50,14 @@ const Footer = () => {
     {
       icon: <Phone className="w-5 h-5" />,
       label: "Phone",
-      value: "(123) 456-7890",
-      action: () => window.open('tel:+1234567890', '_self')
+      value: "707-359-7385",
+      action: () => window.open('tel:7073597385', '_self')
     },
     {
       icon: <Mail className="w-5 h-5" />,
       label: "Email",
-      value: "hello@sucasatherapy.co",
-      action: () => window.open('mailto:hello@sucasatherapy.co', '_self')
+      value: "admin@sucasatherapy.com",
+      action: () => window.open('mailto:admin@sucasatherapy.com', '_self')
     },
     {
       icon: <MapPin className="w-5 h-5" />,
